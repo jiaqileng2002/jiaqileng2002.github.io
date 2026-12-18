@@ -391,8 +391,8 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-dec-2026-our-paper-tame3d-slam-taming-general-3d-priors-for-robust-in-the-wild-slam-has-been-accepted-at-iclr-2027-mar-2026-our-new-paper-preference-score-distillation-leveraging-2d-rewards-to-align-text-to-3d-generation-with-human-preference-is-now-available-on-arxiv",
-          title: '🎉 [Dec 2026] Our paper “Tame3D-SLAM: Taming General 3D Priors for Robust In-the-Wild...',
+            },},{id: "news-mar-2026-our-new-paper-preference-score-distillation-leveraging-2d-rewards-to-align-text-to-3d-generation-with-human-preference-is-now-available-on-arxiv",
+          title: '📄 [Mar 2026] Our new paper “Preference Score Distillation: Leveraging 2D Rewards to...',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
