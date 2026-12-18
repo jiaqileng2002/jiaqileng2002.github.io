@@ -26,12 +26,10 @@ latest_posts:
 
 ### About Me
 
-Hi! I'm **Jiaqi Leng (冷佳骐)**, currently a second-year Master's student at **Fudan University**, where I am fortunately advised by [Prof. Zuxuan Wu](https://zxwu.azurewebsites.net/). Prior to this, I received my B.S. in Mathematics and Applied Mathematics from **Ocean University of China** with the highest honor (**National Scholarship**, top 0.2%). As an undergraduate, I gained my early research experience under the guidance of [Prof. Yakun Ju](https://juyakun.github.io/) and [Prof. Hao Fan](https://fanhao.github.io/).
+Hi! I'm **Jiaqi Leng (冷佳骐)**, a final-year master's student at **Fudan University**, advised by [Prof. Zuxuan Wu](https://zxwu.azurewebsites.net/). I have also been fortunate to receive research guidance from [Dr. Minye Wu](https://wuminye.github.io/). Previously, I received my B.S. in Mathematics and Applied Mathematics from **Ocean University of China**, where I was awarded the **National Scholarship** (top 0.2%) and conducted research under the guidance of [Prof. Yakun Ju](https://juyakun.github.io/) and [Prof. Hao Fan](https://fanhao.github.io/).
 
-My overarching research goal is to advance **Spatial Intelligence** by bridging mathematical principles with modern vision frameworks. My research trajectory evolves along a structured path: 
+I am currently a research intern at [JD Explore Academy](https://research.joyai.com/), mentored by [Yanyan Zou](https://zoezou2015.github.io/) in [Jiachen Liu](https://scholar.google.com/citations?user=9ClaqP0AAAAJ)'s team. My work focuses on multimodal generation and dynamic spatial memory.
 
-> **Physical Constraints** (PDEs) $\rightarrow$ **Generative Priors** $\rightarrow$ **Dynamic SLAM** $\rightarrow$ **Spatial Intelligence**
+My research interests lie at the intersection of **3D Vision, Generative Modeling, and Spatial Intelligence**. I am particularly interested in combining geometric and physical principles with large-scale representation learning to build world models that can reconstruct, maintain, and predict the evolving state of the physical world. My long-term goal is to develop spatial intelligence systems that enable embodied agents to perceive and interact with dynamic environments.
 
-I believe that grounding 3D vision in physical and geometric realities is the key to creating intelligent agents that truly understand and interact with the dynamic world.
-
-🔥 **I am actively seeking Ph.D. opportunities for Fall 2027 in 3D Vision.** If our research interests align, please feel free to reach out via [Email](mailto:jqleng24@m.fudan.edu.cn)!
+🔥 **I am actively seeking Ph.D. opportunities for Fall 2027 in 3D Vision and World Models.** If our research interests align, please feel free to reach out via [Email](mailto:jqleng24@m.fudan.edu.cn)!
