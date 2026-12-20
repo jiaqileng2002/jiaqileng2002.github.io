@@ -61,14 +61,16 @@ layout: default
         <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
       </h2>
       {% include selected_papers.liquid %}
+    {% endif %}
+
     <!-- Experience -->
     <h2>experience</h2>
     {% include experience.liquid %}
 
-    <!-- Academic Service -->
-    <h2>academic service</h2>
-    {% include academic_service.liquid %}
-    {% endif %}
+    {% comment %}
+      <h2>academic service</h2>
+      {% include academic_service.liquid %}
+    {% endcomment %}
 
     <!-- Social -->
     {% if page.social %}
