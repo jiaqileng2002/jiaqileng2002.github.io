@@ -28,7 +28,7 @@ latest_posts:
 
 Hi! I'm **Jiaqi Leng (冷佳骐)**, a final-year master's student at **Fudan University**, advised by [Prof. Zuxuan Wu](https://zxwu.azurewebsites.net/). I have also been fortunate to receive research guidance from [Dr. Minye Wu](https://wuminye.github.io/). Previously, I received my B.S. in Mathematics and Applied Mathematics from **Ocean University of China**, where I was awarded the **National Scholarship** (top 0.2%) and conducted research under the guidance of [Prof. Yakun Ju](https://juyakun.github.io/) and [Prof. Hao Fan](https://fanhao.github.io/).
 
-I am currently a research intern at [JD Explore Academy](https://research.joyai.com/), mentored by [Yanyan Zou](https://zoezou2015.github.io/) in [Jiachen Liu](https://scholar.google.com/citations?user=9ClaqP0AAAAJ)'s team. My work focuses on multimodal generation and dynamic spatial memory.
+I am currently a research intern at [Joy Future Academy](https://research.joyai.com/), mentored by [Yanyan Zou](https://zoezou2015.github.io/) in [Jiachen Liu](https://scholar.google.com/citations?user=9ClaqP0AAAAJ)'s team. My work focuses on multimodal generation and dynamic spatial memory.
 
 My research interests lie at the intersection of **3D Vision, Generative Modeling, and Spatial Intelligence**. I am particularly interested in combining geometric and physical principles with large-scale representation learning to build world models that can reconstruct, maintain, and predict the evolving state of the physical world. My long-term goal is to develop spatial intelligence systems that enable embodied agents to perceive and interact with dynamic environments.
 
