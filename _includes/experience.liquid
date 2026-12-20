@@ -1,0 +1,72 @@
+{% comment %}
+  Optional logos in assets/img/: jd.png, fudan.png, ouc.png.
+  Without a logo, display the institution's initials.
+{% endcomment %}
+{% assign institutions = 'jd,fudan,ouc' | split: ',' %}
+<ul class="list-unstyled mb-4">
+  {% for institution in institutions %}
+    {% case institution %}
+      {% when 'jd' %}
+        {% assign initials = 'JD' %}
+        {% assign name = 'JD Explore Academy' %}
+        {% assign role = 'Research Intern' %}
+        {% assign dates = 'Sep 2026 – Present' %}
+        {% capture details %}
+          Dynamic spatial memory for video generation.
+          Mentored by <a href="https://zoezou2015.github.io/">Yanyan Zou</a>
+          in <a href="https://scholar.google.com/citations?user=9ClaqP0AAAAJ">Jiachen Liu</a>’s team.
+        {% endcapture %}
+      {% when 'fudan' %}
+        {% assign initials = 'FDU' %}
+        {% assign name = 'Fudan University' %}
+        {% assign role = 'M.S. in Electronic and Information Engineering' %}
+        {% assign dates = 'Sep 2024 – Present' %}
+        {% capture details %}
+          3D reconstruction, SLAM and spatial representation learning.
+          Advised by <a href="https://zxwu.azurewebsites.net/">Prof. Zuxuan Wu</a>,
+          with research guidance from <a href="https://wuminye.github.io/">Dr. Minye Wu</a>.
+        {% endcapture %}
+      {% when 'ouc' %}
+        {% assign initials = 'OUC' %}
+        {% assign name = 'Ocean University of China' %}
+        {% assign role = 'B.S. in Mathematics and Applied Mathematics' %}
+        {% assign dates = 'Sep 2020 – Jun 2024' %}
+        {% capture details %}
+          Surface reconstruction from noisy normals.
+          Supervised by <a href="https://juyakun.github.io/">Prof. Yakun Ju</a>
+          and <a href="https://fanhao.github.io/">Prof. Hao Fan</a>.
+        {% endcapture %}
+    {% endcase %}
+
+    {% assign logo_path = '/assets/img/' | append: institution | append: '.png' %}
+    {% assign logo = site.static_files | where: 'path', logo_path | first %}
+    <li
+      class="d-flex align-items-start py-3"
+      {% unless forloop.last %}
+        style="border-bottom: 1px solid var(--global-divider-color)"
+      {% endunless %}
+    >
+      <div class="flex-shrink-0 mr-3 d-none d-sm-flex align-items-center justify-content-center" style="width: 64px; height: 64px" aria-hidden="true">
+        {% if logo %}
+          <img src="{{ logo.path | relative_url }}" alt="" width="64" height="64" style="object-fit: contain" loading="lazy">
+        {% else %}
+          <span class="font-weight-bold" style="color: var(--global-theme-color); font-size: 1.25rem">{{ initials }}</span>
+        {% endif %}
+      </div>
+      <div class="flex-grow-1">
+        <div class="d-flex flex-wrap justify-content-between align-items-baseline">
+          <strong class="mr-2">
+            {% if institution == 'jd' %}
+              <a href="https://research.joyai.com/">{{ name }}</a>
+            {% else %}
+              {{ name }}
+            {% endif %}
+          </strong>
+          <small class="text-nowrap">{{ dates }}</small>
+        </div>
+        <div>{{ role }}</div>
+        <div class="small mt-1">{{ details | strip }}</div>
+      </div>
+    </li>
+  {% endfor %}
+</ul>
